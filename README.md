@@ -20,7 +20,7 @@ pnpm release               # build + deploy to Cloudflare
 ```
 
 `pnpm deploy` is a built-in pnpm command, so the deploy script is called `release`.
-To use ngomebiz.com, uncomment `routes` in `wrangler.jsonc` once the domain is on Cloudflare DNS.
+It deploys to ngomebiz.com and www.ngomebiz.com (custom domains under `routes` in `wrangler.jsonc`).
 
 ## Before launch
 - Google Play: replace the "coming soon" badges in `site/index.html` with links, and add `Android` to `operatingSystem`
