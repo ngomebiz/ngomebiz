@@ -9,10 +9,21 @@ pnpm build    # minified CSS + og-image.png + apple-touch-icon.png
 pnpm serve    # preview site/ locally
 ```
 
-Deploy the `site/` folder to any static host.
+## Deploy (Cloudflare Workers)
+
+Config is in `wrangler.jsonc`; it serves `site/` as static assets.
+
+```
+pnpm exec wrangler login   # once
+pnpm preview:cf            # build + run locally on the Workers runtime
+pnpm release               # build + deploy to Cloudflare
+```
+
+`pnpm deploy` is a built-in pnpm command, so the deploy script is called `release`.
+To use ngomebiz.com, uncomment `routes` in `wrangler.jsonc` once the domain is on Cloudflare DNS.
 
 ## Before launch
-- Store links: `STORE_LINKS` in `site/main.js`
+- Google Play: replace the "coming soon" badges in `site/index.html` with links, and add `Android` to `operatingSystem`
 - Footer: WhatsApp number, social URLs, /privacy and /terms pages
 - Testimonials are placeholders: replace with real, permissioned quotes
 - Have a native speaker review the Kiswahili hero copy

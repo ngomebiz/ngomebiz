@@ -3,20 +3,9 @@
 
   var root = document.documentElement;
 
-  // TODO: replace with the real store listings
-  var STORE_LINKS = {
-    ios: "https://apps.apple.com/app/idXXXXXXXXXX",
-    android: "https://play.google.com/store/apps/details?id=app.ngomebiz"
-  };
-
   function save(key, value) {
     try { localStorage.setItem(key, value); } catch (e) {}
   }
-
-  // Store buttons
-  document.querySelectorAll("[data-store]").forEach(function (a) {
-    a.href = STORE_LINKS[a.getAttribute("data-store")];
-  });
 
   // Theme toggle
   var themeBtn = document.getElementById("theme-toggle");

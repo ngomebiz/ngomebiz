@@ -3,11 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-53N5NMV3");
+  </script>
   <title>NgomeBiz: Invoices and tax-ready books from your phone</title>
   <meta name="description" content="NgomeBiz is the invoicing app for small businesses in Tanzania Mainland and Zanzibar. Create professional invoices, get VAT right for TRA or ZRA, track payments and stock, and keep your records safe, even offline.">
   <link rel="canonical" href="https://ngomebiz.com/">
   <meta name="theme-color" content="#F0F4F8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B1622" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6759810214">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
@@ -25,7 +38,7 @@
   <meta property="og:locale:alternate" content="sw_TZ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NgomeBiz: Professional invoices and tax-ready books, from your phone">
-  <meta name="twitter:description" content="The invoicing app for small businesses in Tanzania Mainland and Zanzibar. Built for TRA and ZRA VAT.">
+  <meta name="twitter:description" content="The invoicing app for small businesses in Tanzania Mainland and Zanzibar.">
   <meta name="twitter:image" content="https://ngomebiz.com/og-image.png">
 
   <script type="application/ld+json">
@@ -34,7 +47,7 @@
     "@type": "SoftwareApplication",
     "name": "NgomeBiz",
     "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Android, iOS",
+    "operatingSystem": "iOS",
     "description": "Mobile invoicing and business management for small businesses in Tanzania Mainland and Zanzibar.",
     "areaServed": [{ "@type": "Place", "name": "Tanzania Mainland" }, { "@type": "Place", "name": "Zanzibar" }],
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TZS" }
@@ -61,6 +74,8 @@
   <script src="main.js" defer></script>
 </head>
 <body class="min-h-screen overflow-x-hidden">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53N5NMV3" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- Icon sprite (Lucide, ISC licence) -->
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="absolute size-0 overflow-hidden" aria-hidden="true" focusable="false">
@@ -131,11 +146,6 @@
   <div aria-hidden="true" class="absolute inset-0 -z-10 bg-[radial-gradient(60rem_30rem_at_85%_-10%,rgb(6_182_212/0.22),transparent_70%),radial-gradient(40rem_30rem_at_-10%_110%,rgb(14_116_144/0.16),transparent_70%)]"></div>
   <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-12 pb-16 sm:px-6 md:grid-cols-[1.1fr_1fr] md:pt-20 md:pb-24">
     <div>
-      <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1.5 text-sm font-semibold text-fg">
-        <svg class="icon size-4 text-gain-fg" aria-hidden="true"><use href="#i-shield"/></svg>
-        <span data-l="en">Built for TRA &amp; ZRA VAT</span>
-        <span data-l="sw" lang="sw">Imejengwa kwa VAT ya TRA na ZRA</span>
-      </p>
       <h1 class="text-[2.35rem] leading-[1.08] sm:text-5xl lg:text-6xl">
         <span data-l="en">Professional invoices and <span class="bg-gradient-to-r from-teal to-teal-deep bg-clip-text text-transparent dark:from-cyan dark:to-[#67e8f9]">tax-ready books</span>, from your phone.</span>
         <span data-l="sw" lang="sw">Ankara za kitaalamu na <span class="bg-gradient-to-r from-teal to-teal-deep bg-clip-text text-transparent dark:from-cyan dark:to-[#67e8f9]">hesabu tayari kwa kodi</span>, kutoka simuni mwako.</span>
@@ -145,14 +155,15 @@
         <span data-l="sw" lang="sw">NgomeBiz inalinda kumbukumbu za biashara yako: salama, sahihi na tayari kwa TRA au ZRA. Hakuna tena vitabu vya risiti, ujumbe wa WhatsApp uliopotea wala Excel usiku wa manane.</span>
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href="#" class="store-btn" data-store="ios">
+        <a href="https://apps.apple.com/app/invoice-maker-ngome-biz/id6759810214" class="store-btn" data-store="ios">
           <svg aria-hidden="true"><use href="#logo-apple"/></svg>
           <span><small><span data-l="en">Download on the</span><span data-l="sw" lang="sw">Pakua kwenye</span></small><strong>App Store</strong></span>
         </a>
-        <a href="#" class="store-btn" data-store="android">
+        <!-- Android: swap this for an <a class="store-btn"> link once the Play listing is live -->
+        <span class="store-btn store-btn-soon">
           <svg aria-hidden="true"><use href="#logo-play"/></svg>
-          <span><small><span data-l="en">Get it on</span><span data-l="sw" lang="sw">Ipate kwenye</span></small><strong>Google Play</strong></span>
-        </a>
+          <span><small><span data-l="en">Android coming soon to</span><span data-l="sw" lang="sw">Android inakuja hivi karibuni</span></small><strong>Google Play</strong></span>
+        </span>
       </div>
       <p class="mt-5 text-sm text-muted">
         <span data-l="en">Free during early access · Works offline · Tanzania Mainland &amp; Zanzibar</span>
@@ -555,14 +566,14 @@
     <h2 id="cta-title" class="mx-auto mt-6 max-w-2xl text-3xl sm:text-4xl">Build your fortress. Start invoicing today.</h2>
     <p class="mx-auto mt-4 max-w-lg text-lg text-[#c9d6e3]">Free to download. Your first invoice takes less than a minute.</p>
     <div class="mt-8 flex flex-wrap justify-center gap-3">
-      <a href="#" class="store-btn bg-black" data-store="ios">
+      <a href="https://apps.apple.com/app/invoice-maker-ngome-biz/id6759810214" class="store-btn bg-black" data-store="ios">
         <svg aria-hidden="true"><use href="#logo-apple"/></svg>
         <span><small>Download on the</small><strong>App Store</strong></span>
       </a>
-      <a href="#" class="store-btn bg-black" data-store="android">
+      <span class="store-btn store-btn-soon">
         <svg aria-hidden="true"><use href="#logo-play"/></svg>
-        <span><small>Get it on</small><strong>Google Play</strong></span>
-      </a>
+        <span><small>Android coming soon to</small><strong>Google Play</strong></span>
+      </span>
     </div>
   </div>
 </section>

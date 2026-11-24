@@ -136,6 +136,10 @@
   }
   .store-btn svg { width: 1.6rem; height: 1.6rem; flex-shrink: 0; }
   .store-btn small { @apply block text-[0.7rem] leading-tight opacity-85; }
+  /* Not yet available: same badge, dashed outline, no hover lift */
+  .store-btn-soon {
+    @apply cursor-default border border-dashed border-white/45 bg-ink-2 ring-0 hover:translate-y-0;
+  }
   .store-btn strong { @apply block text-lg leading-tight font-semibold; }
 
   /* Phone mockup frame */
