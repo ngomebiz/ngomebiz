@@ -20,9 +20,10 @@ pnpm release               # build + deploy to Cloudflare
 ```
 
 `pnpm deploy` is a built-in pnpm command, so the deploy script is called `release`.
-It deploys to ngomebiz.com and www.ngomebiz.com (custom domains under `routes` in `wrangler.jsonc`).
+It deploys to ngomebiz.com and www.ngomebiz.com (custom domains under `routes` in `wrangler.jsonc`); `src/worker.js` 301-redirects www to the apex.
 
 ## Before launch
+- SEO: verify ngomebiz.com in Google Search Console and submit `https://ngomebiz.com/sitemap.xml`; bump `lastmod` in `site/sitemap.xml` when content changes
 - Google Play: replace the "coming soon" badges in `site/index.html` with links, and add `Android` to `operatingSystem`
 - Footer: WhatsApp number, social URLs, /privacy and /terms pages
 - Testimonials are placeholders: replace with real, permissioned quotes

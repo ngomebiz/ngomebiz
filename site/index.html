@@ -17,6 +17,7 @@
   </script>
   <title>NgomeBiz: Invoices and tax-ready books from your phone</title>
   <meta name="description" content="NgomeBiz is the invoicing app for small businesses in Tanzania Mainland and Zanzibar. Create professional invoices, get VAT right for TRA or ZRA, track payments and stock, and keep your records safe, even offline.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ngomebiz.com/">
   <meta name="theme-color" content="#F0F4F8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B1622" media="(prefers-color-scheme: dark)">
@@ -44,13 +45,37 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "NgomeBiz",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "iOS",
-    "description": "Mobile invoicing and business management for small businesses in Tanzania Mainland and Zanzibar.",
-    "areaServed": [{ "@type": "Place", "name": "Tanzania Mainland" }, { "@type": "Place", "name": "Zanzibar" }],
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TZS" }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ngomebiz.com/#org",
+        "name": "NgomeBiz",
+        "url": "https://ngomebiz.com/",
+        "logo": "https://ngomebiz.com/apple-touch-icon.png",
+        "email": "hello@ngomebiz.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ngomebiz.com/#website",
+        "name": "NgomeBiz",
+        "url": "https://ngomebiz.com/",
+        "inLanguage": ["en", "sw"],
+        "publisher": { "@id": "https://ngomebiz.com/#org" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "NgomeBiz",
+        "url": "https://ngomebiz.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "iOS",
+        "installUrl": "https://apps.apple.com/app/invoice-maker-ngome-biz/id6759810214",
+        "image": "https://ngomebiz.com/og-image.png",
+        "description": "Mobile invoicing and business management for small businesses in Tanzania Mainland and Zanzibar.",
+        "areaServed": [{ "@type": "Place", "name": "Tanzania Mainland" }, { "@type": "Place", "name": "Zanzibar" }],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TZS" },
+        "publisher": { "@id": "https://ngomebiz.com/#org" }
+      }
+    ]
   }
   </script>
 
