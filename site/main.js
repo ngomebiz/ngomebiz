@@ -7,11 +7,14 @@
     try { localStorage.setItem(key, value); } catch (e) {}
   }
 
-  // Theme toggle
+  // Theme toggle (labels follow the page language: / is English, /sw/ is Kiswahili)
   var themeBtn = document.getElementById("theme-toggle");
+  var sw = root.lang === "sw";
   function syncThemeLabel() {
     var dark = root.classList.contains("dark");
-    themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    themeBtn.setAttribute("aria-label", dark
+      ? (sw ? "Badilisha kuwa hali ya mwanga" : "Switch to light mode")
+      : (sw ? "Badilisha kuwa hali ya giza" : "Switch to dark mode"));
   }
   themeBtn.addEventListener("click", function () {
     var dark = root.classList.toggle("dark");
@@ -19,22 +22,6 @@
     syncThemeLabel();
   });
   syncThemeLabel();
-
-  // Language toggle (English / Kiswahili)
-  var langBtn = document.getElementById("lang-toggle");
-  function syncLangLabel() {
-    var sw = root.getAttribute("data-lang") === "sw";
-    langBtn.setAttribute("aria-label", sw ? "Badilisha lugha kuwa Kiingereza" : "Switch language to Kiswahili");
-  }
-  if (langBtn) {
-    langBtn.addEventListener("click", function () {
-      var next = root.getAttribute("data-lang") === "sw" ? "en" : "sw";
-      root.setAttribute("data-lang", next);
-      save("ngome-lang", next);
-      syncLangLabel();
-    });
-    syncLangLabel();
-  }
 
   // Screenshot carousel: native scroll-snap, buttons just scroll by one slide
   var track = document.getElementById("carousel");

@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
-    <radialGradient id="glow" cx="0.85" cy="0" r="0.9"><stop offset="0" stop-color="#06B6D4" stop-opacity="0.45"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06B6D4"/><stop offset="1" stop-color="#0E7490"/></linearGradient>
-  </defs>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.9"><stop offset="0" stop-color="#06B6D4" stop-opacity="0.45"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>  </defs>
   <rect width="1200" height="630" fill="#0B1622"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
   <g transform="translate(80 80)">
-    <rect width="64" height="64" rx="18" fill="url(#g)"/>
-    <path transform="scale(2)" fill="#fff" d="M8 25V12h3V8.5h3V12h4V8.5h3V12h3v13h-6.2v-4.3a1.8 1.8 0 0 0-3.6 0V25Z"/>
+    <svg width="64" height="64" viewBox="192 192 640 640"><image href="app-icon.png" width="1024" height="1024"/></svg>
     <text x="84" y="46" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">NgomeBiz</text>
   </g>
   <text font-family="Outfit, Helvetica, Arial, sans-serif" font-weight="700" fill="#fff" font-size="64">

@@ -92,10 +92,6 @@
   }
   [id] { scroll-margin-top: 5rem; }
 
-  /* Language toggle: show only the active language */
-  html:not([data-lang="sw"]) [data-l="sw"],
-  html[data-lang="sw"] [data-l="en"] { display: none !important; }
-
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; }
