@@ -164,6 +164,15 @@
   .chip-filed   { @apply bg-gain/20 text-[#146c34]; }
   .chip-paid    { @apply bg-gain/20 text-[#146c34]; }
 
+  /* Long-form text on /privacy and /terms */
+  .legal { @apply leading-relaxed; }
+  .legal h2 { @apply mt-12 text-2xl; }
+  .legal h3 { @apply mt-8 text-lg; }
+  .legal p, .legal ul { @apply mt-4; }
+  .legal ul { @apply list-disc space-y-2 pl-6; }
+  .legal a { @apply text-accent underline underline-offset-2; }
+  .legal strong { @apply font-semibold; }
+
   .faq summary { list-style: none; }
   .faq summary::-webkit-details-marker { display: none; }
   .faq[open] .faq-plus { transform: rotate(45deg); }

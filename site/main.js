@@ -26,13 +26,15 @@
     var sw = root.getAttribute("data-lang") === "sw";
     langBtn.setAttribute("aria-label", sw ? "Badilisha lugha kuwa Kiingereza" : "Switch language to Kiswahili");
   }
-  langBtn.addEventListener("click", function () {
-    var next = root.getAttribute("data-lang") === "sw" ? "en" : "sw";
-    root.setAttribute("data-lang", next);
-    save("ngome-lang", next);
+  if (langBtn) {
+    langBtn.addEventListener("click", function () {
+      var next = root.getAttribute("data-lang") === "sw" ? "en" : "sw";
+      root.setAttribute("data-lang", next);
+      save("ngome-lang", next);
+      syncLangLabel();
+    });
     syncLangLabel();
-  });
-  syncLangLabel();
+  }
 
   // Screenshot carousel: native scroll-snap, buttons just scroll by one slide
   var track = document.getElementById("carousel");
@@ -57,5 +59,6 @@
     update();
   }
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 })();
