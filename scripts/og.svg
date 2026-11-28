@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
-    <radialGradient id="glow" cx="0.85" cy="0" r="0.9"><stop offset="0" stop-color="#06B6D4" stop-opacity="0.45"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>  </defs>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.9"><stop offset="0" stop-color="#1CADC0" stop-opacity="0.45"/><stop offset="1" stop-color="#1CADC0" stop-opacity="0"/></radialGradient>  </defs>
   <rect width="1200" height="630" fill="#0B1622"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
   <g transform="translate(80 80)">
@@ -9,7 +9,7 @@
   </g>
   <text font-family="Outfit, Helvetica, Arial, sans-serif" font-weight="700" fill="#fff" font-size="64">
     <tspan x="80" y="290">Professional invoices</tspan>
-    <tspan x="80" y="368">and <tspan fill="#22D3EE">tax-ready books</tspan>,</tspan>
+    <tspan x="80" y="368">and <tspan fill="#63D0E1">tax-ready books</tspan>,</tspan>
     <tspan x="80" y="446">from your phone.</tspan>
   </text>
   <text x="80" y="540" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="28" fill="#A3B3C4">Tanzania Mainland · Zanzibar</text>

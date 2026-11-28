@@ -8,9 +8,9 @@
 @theme {
   --font-sans: "Outfit", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
-  --color-cyan: #06b6d4;
-  --color-teal: #0891b2;
-  --color-teal-deep: #0e7490;
+  --color-cyan: #1cadc0;
+  --color-teal: #1090a1;
+  --color-teal-deep: #027785;
   --color-ink: #0b1622;
   --color-ink-2: #13202e;
   --color-mist: #f0f4f8;
@@ -29,8 +29,8 @@
   --fg: #0b1622;
   --muted: #475569;
   --line: #d5dfe9;
-  --accent: #0e7490;          /* text/links on light: 5.0:1 on --bg */
-  --accent-strong: #0e7490;   /* primary button fill */
+  --accent: #027785;          /* text/links on light: 4.8:1 on --bg */
+  --accent-strong: #027785;   /* primary button fill */
   --on-accent: #ffffff;
   --gain-fg: #15803d;
   --gold-fg: #85640f;
@@ -45,8 +45,8 @@
   --fg: #e8eff6;
   --muted: #a3b3c4;
   --line: #24384d;
-  --accent: #22d3ee;
-  --accent-strong: #06b6d4;
+  --accent: #63d0e1;
+  --accent-strong: #1cadc0;
   --on-accent: #0b1622;
   --gain-fg: #4ade80;
   --gold-fg: #e3bf62;
@@ -141,7 +141,7 @@
   /* Phone mockup frame */
   .phone {
     @apply relative mx-auto w-[15.5rem] rounded-[2.4rem] bg-ink p-2.5 shadow-2xl ring-1 ring-white/10 sm:w-[17rem];
-    box-shadow: 0 30px 60px -20px rgb(8 145 178 / 0.35), 0 10px 25px -10px rgb(11 22 34 / 0.4);
+    box-shadow: 0 30px 60px -20px rgb(16 144 161 / 0.35), 0 10px 25px -10px rgb(11 22 34 / 0.4);
   }
   .phone::before {
     content: "";
@@ -155,10 +155,13 @@
   .chip {
     @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.65rem] font-semibold;
   }
-  .chip-open    { @apply bg-cyan/15 text-[#0e5f75]; }
+  .chip-open    { @apply bg-cyan/15 text-[#04616c]; }
   .chip-review  { @apply bg-gold/25 text-[#6b500a]; }
   .chip-filed   { @apply bg-gain/20 text-[#146c34]; }
   .chip-paid    { @apply bg-gain/20 text-[#146c34]; }
+  /* Chip text above is for the always-light phone screens; on themed cards it follows the theme */
+  .card .chip-open { @apply text-accent; }
+  .card .chip-paid { @apply text-gain-fg; }
 
   /* Long-form text on /privacy and /terms */
   .legal { @apply leading-relaxed; }
